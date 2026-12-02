@@ -1,0 +1,57 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "nombre": "Cusco"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.9786,
+                    -13.5167
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nombre": "Urcos"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.6253,
+                    -13.6878
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nombre": "Sicuani"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.2261,
+                    -14.2711
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "nombre": "Espinar (Yauri)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.4139,
+                    -14.7936
+                ]
+            }
+        }
+    ]
+}
